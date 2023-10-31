@@ -20,3 +20,5 @@ Ik heb drie schetsen gemaakt (divergeren) en er één uitgekozen om een metafori
 # [4. Een idee uitwerken (convergeren)](https://github.com/khdulkadir/schets-je-ontwikkeling/wiki#4-een-idee-uitwerken-convergeren)
 
 Ik heb bij de metaforische schets gebruikt gemaakt van een lange weg, waarop ik een auto bestuur en langs meerdere checkpoints rij. In de verte is de finishline zichtbaar. De finishlijn is metafoor voor pro front end developer.
+
+![schets](https://github.com/Khdulkadir/schets-je-ontwikkeling/assets/144004145/dbb96753-59fe-4163-b3d2-eb757715a28b)
